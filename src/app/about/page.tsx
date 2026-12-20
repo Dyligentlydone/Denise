@@ -238,6 +238,157 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* Meet Our Team */}
+      <section className="py-16 bg-cream-light">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-sage-800 mb-4">
+              Meet Our Team
+            </h2>
+            <p className="text-lg text-sage-700 max-w-2xl mx-auto mb-4">
+              Authentic Self Holistic Psychotherapy is home to a team of clinicians dedicated to supporting you and your family.
+            </p>
+            <div className="w-24 h-1 bg-sage-500 mx-auto"></div>
+          </div>
+
+          <div className="max-w-5xl mx-auto">
+            <div className="flex flex-col lg:flex-row-reverse gap-12 items-center">
+              {/* Profile Image */}
+              <motion.div 
+                initial={{ opacity: 0, x: 30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+                className="w-full lg:w-1/3 relative"
+              >
+                <div className="relative w-full aspect-square overflow-hidden rounded-lg shadow-lg">
+                  <img
+                    src="/images/geoff-headshot.png"
+                    alt="Geoffery Stevens, LMSW"
+                    className="w-full h-full"
+                    style={{
+                      display: 'block',
+                      position: 'relative',
+                      zIndex: 1,
+                      objectFit: 'cover',
+                      objectPosition: 'center 30%',
+                      width: '100%',
+                      height: '100%'
+                    }}
+                    onError={(e) => {
+                      console.error('Image failed to load');
+                    }}
+                  />
+                  
+                  {/* Gradient overlay */}
+                  <div style={{
+                    position: 'absolute',
+                    top: 0,
+                    left: 0,
+                    width: '100%',
+                    height: '100%',
+                    background: 'linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent)',
+                    display: 'flex',
+                    alignItems: 'flex-end',
+                    padding: '1.5rem',
+                    zIndex: 53
+                  }}>
+                    <div>
+                      <h3 style={{
+                        fontSize: '1.5rem',
+                        fontFamily: 'serif',
+                        fontWeight: 'bold',
+                        color: 'white',
+                        margin: 0
+                      }}>Geoffery Stevens, LMSW</h3>
+                      <p style={{
+                        color: '#e6fffa',
+                        margin: '0.25rem 0 0 0',
+                        fontSize: '0.875rem'
+                      }}>Licensed Master Social Worker</p>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Bio */}
+              <motion.div 
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                className="w-full lg:w-2/3"
+              >
+                <h3 className="text-2xl md:text-3xl font-serif font-bold text-sage-800 mb-6">
+                  Practical, Collaborative Care for Children, Adults & Families
+                </h3>
+                
+                <div className="prose prose-lg text-sage-700 max-w-none">
+                  <p className="mb-4">
+                    Geoff provides therapeutic services to children, adolescents, adults, and families with a wide range of emotional, behavioral, and mental health needs.
+                  </p>
+                  
+                  <p className="mb-4">
+                    He has worked extensively with local schools, collaborating with educators, administrators, and families to address students&apos; emotional, behavioral, social, and academic challenges.
+                  </p>
+                  
+                  <p className="mb-6">
+                    His professional background includes home-based counseling, working with adolescents involved in the juvenile justice system, developing community-based treatment programs for at-risk youth, and university-level teaching.
+                  </p>
+                  
+                  <div className="bg-sage-50 p-6 rounded-lg border-l-4 border-sage-500">
+                    <p className="text-sage-800 italic">
+                      Geoff takes a practical, collaborative, and individualized approach to therapy. He strives to create a comfortable, supportive, and nonjudgmental environment where individuals and families can build resilience, develop effective coping strategies, strengthen relationships, and achieve meaningful, lasting change.
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            </div>
+
+            {/* Areas of Focus */}
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="bg-white p-6 rounded-lg border-l-4 border-sage-500 mt-12"
+            >
+              <h3 className="text-xl font-semibold text-sage-800 mb-4">Areas of Focus</h3>
+              <div className="flex flex-wrap gap-3">
+                {[
+                  'Anxiety',
+                  'Depression',
+                  'ADHD',
+                  'Autism Spectrum Disorders',
+                  'Emotional Regulation',
+                  'Trauma',
+                  'Anger Management',
+                  'Individual & Family Therapy',
+                  'Parent Consultation',
+                  'School-Related Difficulties'
+                ].map((specialty) => (
+                  <span 
+                    key={specialty}
+                    className="inline-flex items-center px-4 py-2 bg-sage-50 text-sage-800 text-sm font-medium rounded-full border border-sage-200"
+                  >
+                    {specialty}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+            
+            <div className="mt-12 text-center">
+              <Link 
+                href="/contact"
+                className="inline-flex items-center px-6 py-3 border-2 border-[#84b3a8] text-base font-medium rounded-md text-white bg-[#84b3a8] hover:bg-sage-700 hover:border-white transition-colors"
+              >
+                Get in Touch
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
