@@ -1,7 +1,6 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
 import { FaHeart, FaUsers, FaHome, FaBrain, FaHandHoldingHeart } from 'react-icons/fa';
 
 const fadeInUp = {
@@ -256,12 +255,14 @@ export default function ServicesPage() {
                 
                 <div className="mt-10 text-center
                 ">
-                  <Link 
-                    href="/contact" 
+                  <a 
+                    href="https://denise-potter.clientsecure.me/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-block px-8 py-2 border-2 border-[#84b3a8] text-[#84b3a8] hover:bg-sage-700 hover:border-white hover:text-white font-medium rounded-md transition-colors duration-300"
                   >
-                    Have Questions? Contact Me
-                  </Link>
+                    Schedule a Free Consultation
+                  </a>
                 </div>
               </div>
             </motion.div>
