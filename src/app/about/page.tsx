@@ -379,12 +379,14 @@ export default function AboutPage() {
             </motion.div>
             
             <div className="mt-12 text-center">
-              <Link 
-                href="/contact"
+              <a 
+                href="https://denise-potter.clientsecure.me/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center px-6 py-3 border-2 border-[#84b3a8] text-base font-medium rounded-md text-white bg-[#84b3a8] hover:bg-sage-700 hover:border-white transition-colors"
               >
-                Get in Touch
-              </Link>
+                Schedule a Free Consultation
+              </a>
             </div>
           </div>
         </div>
