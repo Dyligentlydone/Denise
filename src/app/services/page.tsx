@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { FaHeart, FaUsers, FaHome, FaBrain, FaHandHoldingHeart, FaBalanceScale } from 'react-icons/fa';
+import { FaHeart, FaUsers, FaHome, FaBrain, FaHandHoldingHeart } from 'react-icons/fa';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 20 },
@@ -59,7 +59,7 @@ const services = [
     cta: 'Begin Family Healing'
   },
   {
-    id: 'family',
+    id: 'family-therapy',
     title: 'Family Therapy',
     icon: <FaHome className="w-8 h-8 text-sage-600" />,
     description: 'Help your family navigate challenges and build stronger, healthier relationships.',
@@ -139,7 +139,7 @@ export default function ServicesPage() {
               How I Can Support Your Healing
             </h2>
             <p className="text-sage-600 max-w-3xl mx-auto">
-              Every person's path to healing is unique. Through an integrative blend of psychotherapy, somatic therapy, and hypnotherapy, I offer a compassionate space to explore, heal, and reconnect with your authentic self.
+              Every person&rsquo;s path to healing is unique. Through an integrative blend of psychotherapy, somatic therapy, and hypnotherapy, I offer a compassionate space to explore, heal, and reconnect with your authentic self.
             </p>
             <div className="w-24 h-1 bg-sage-500 mx-auto mt-4"></div>
           </div>
@@ -182,12 +182,14 @@ export default function ServicesPage() {
                 </div>
                 
                 <div className="p-6 bg-sage-50 border-t border-sage-100">
-                  <Link
-                    href={`/book?service=${service.id}`}
+                  <a
+                    href="https://denise-potter.clientsecure.me/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block w-full text-center px-6 py-2 border-2 border-[#84b3a8] text-[#84b3a8] hover:bg-sage-700 hover:border-white hover:text-white font-medium rounded-md transition-colors duration-300"
                   >
                     {service.cta}
-                  </Link>
+                  </a>
                 </div>
               </motion.div>
             ))}

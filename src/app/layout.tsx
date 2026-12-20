@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Poppins, Lora } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -19,19 +19,25 @@ const lora = Lora({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://denisepotter.com"),
   title: "Authentic Self",
   description: "Professional therapy services for individuals, couples, and families. Specializing in anxiety, depression, and relationship issues. Book your session today.",
   keywords: ["therapy", "counseling", "mental health", "anxiety", "depression", "couples therapy", "family therapy"],
-  viewport: "width=device-width, initial-scale=1",
-  themeColor: "#f8f5f0",
   openGraph: {
     title: "Authentic Self",
     description: "Professional therapy services for individuals, couples, and families.",
-    url: "https://yourtherapypractice.com",
-    siteName: "Therapy Practice",
+    url: "https://denisepotter.com",
+    siteName: "Authentic Self Holistic Psychotherapy",
     locale: "en_US",
     type: "website",
+    images: ["/images/logo.png"],
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#f8f5f0",
 };
 
 export default function RootLayout({

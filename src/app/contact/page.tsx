@@ -75,9 +75,6 @@ export default function ContactPage() {
     <div className="min-h-screen" style={{ backgroundColor: '#e7dec4' }}>
       {/* Hero Section */}
       <section className="relative overflow-hidden pt-32 pb-16 md:pt-40 md:pb-24" style={{ backgroundColor: '#e7dec4' }}>
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute inset-0 bg-[url('/images/pattern.svg')] bg-repeat opacity-10"></div>
-        </div>
         
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
@@ -90,7 +87,7 @@ export default function ContactPage() {
               Get in Touch
             </h1>
             <p className="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto">
-              I'm here to answer your questions and help you take the first step toward healing and growth.
+              I&rsquo;m here to answer your questions and help you take the first step toward healing and growth.
             </p>
             <div className="w-24 h-1 bg-sage-600 mx-auto mt-8"></div>
           </motion.div>
@@ -115,7 +112,7 @@ export default function ContactPage() {
                     Send Me a Message
                   </h2>
                   <p className="text-gray-700 mb-8">
-                    Fill out the form below and I'll get back to you as soon as possible.
+                    Fill out the form below and I&rsquo;ll get back to you as soon as possible.
                   </p>
                   
                   {submitStatus.message && (

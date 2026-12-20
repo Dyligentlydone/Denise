@@ -70,7 +70,7 @@ export default function Terms() {
           <section className="mb-8">
             <h2 className="text-2xl font-serif font-semibold text-sage-700 mb-4">User Conduct</h2>
             <p>
-              You agree to use this Site only for lawful purposes and in a manner that does not violate the rights of others, interfere with others' use of the Site, or attempt to compromise the security or functionality of the Site.
+              You agree to use this Site only for lawful purposes and in a manner that does not violate the rights of others, interfere with others&rsquo; use of the Site, or attempt to compromise the security or functionality of the Site.
             </p>
           </section>
 

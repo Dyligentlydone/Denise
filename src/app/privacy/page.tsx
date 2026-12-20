@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
         
         <div className="prose prose-lg max-w-none bg-white p-8 rounded-lg shadow-lg">
           <p className="mb-6">
-            <strong>Authentic Self</strong> ("Authentic Self," "we," "our," or "us") is committed to protecting your privacy and the confidentiality of your personal and health information. This Privacy Policy applies to anyone who visits, accesses, or uses our website, client portal, mobile applications, blogs, or any other digital platforms now or created in the future (collectively referred to as the "Site").
+            <strong>Authentic Self</strong> (&ldquo;Authentic Self,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is committed to protecting your privacy and the confidentiality of your personal and health information. This Privacy Policy applies to anyone who visits, accesses, or uses our website, client portal, mobile applications, blogs, or any other digital platforms now or created in the future (collectively referred to as the &ldquo;Site&rdquo;).
           </p>
           
           <p className="mb-8">
@@ -134,7 +134,7 @@ export default function PrivacyPolicy() {
             Any content you choose to share publicly (including testimonials, reviews, or social media interactions) becomes public information. Please use discretion when sharing personal or health-related information in public forums.
           </p>
 
-          <h2 className="text-2xl font-semibold text-sage-800 mt-8 mb-4">Children's Privacy</h2>
+          <h2 className="text-2xl font-semibold text-sage-800 mt-8 mb-4">Children&rsquo;s Privacy</h2>
           <p className="mb-8">
             Our services and website are not directed to children under the age of 13. We do not knowingly collect information from children without verified parental consent. If such information is identified, it will be promptly deleted.
           </p>

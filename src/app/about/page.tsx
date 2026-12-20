@@ -2,7 +2,6 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 20 },
@@ -40,21 +39,15 @@ export default function AboutPage() {
                 className="w-full lg:w-1/3 relative"
               >
                 <div className="relative w-full aspect-square overflow-hidden rounded-lg shadow-lg">
-                  <img
-                    src="/images/headshot.png"
+                  <Image
+                    src="/images/headshot.jpg"
                     alt="Denise Potter, LMSW"
-                    className="w-full h-full"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 33vw"
                     style={{
-                      display: 'block',
-                      position: 'relative',
-                      zIndex: 1,
                       objectFit: 'cover',
-                      objectPosition: 'center 30%',
-                      width: '100%',
-                      height: '100%'
-                    }}
-                    onError={(e) => {
-                      console.error('Image failed to load');
+                      objectPosition: 'center 30%'
                     }}
                   />
                   
@@ -103,20 +96,20 @@ export default function AboutPage() {
                 
                 <div className="prose prose-lg text-sage-700 max-w-none">
                   <p className="mb-4">
-                    You've spent so long taking care of everyone else—pushing through, holding it together, doing what needs to be done. On the outside, it might look fine. But inside, you can feel the tension—the constant hum of stress, the moments of disconnection, the sense that you've lost touch with who you really are. You're tired of just coping. You want to feel grounded, alive, and at peace in your own skin. You're ready to understand why you respond the way you do—and how to finally shift those patterns, not just manage them.
+                    You&rsquo;ve spent so long taking care of everyone else—pushing through, holding it together, doing what needs to be done. On the outside, it might look fine. But inside, you can feel the tension—the constant hum of stress, the moments of disconnection, the sense that you&rsquo;ve lost touch with who you really are. You&rsquo;re tired of just coping. You want to feel grounded, alive, and at peace in your own skin. You&rsquo;re ready to understand why you respond the way you do—and how to finally shift those patterns, not just manage them.
                   </p>
                   
                   <p className="mb-4">
-                    Through an integrative approach—blending psychotherapy, somatic work, and hypnotherapy—we'll explore the deeper layers of your experience with compassion and curiosity. Together, we'll calm your nervous system, uncover the roots of what's been holding you back, and gently heal the places that still carry old pain.
+                    Through an integrative approach—blending psychotherapy, somatic work, and hypnotherapy—we&rsquo;ll explore the deeper layers of your experience with compassion and curiosity. Together, we&rsquo;ll calm your nervous system, uncover the roots of what&rsquo;s been holding you back, and gently heal the places that still carry old pain.
                   </p>
                   
                   <p className="mb-6">
-                    This is your invitation to come home to yourself—to build resilience, presence, and authentic connection. You don't have to do it alone. Let's take the next step together.
+                    This is your invitation to come home to yourself—to build resilience, presence, and authentic connection. You don&rsquo;t have to do it alone. Let&rsquo;s take the next step together.
                   </p>
                   
                   <div className="bg-sage-50 p-6 rounded-lg border-l-4 border-sage-500">
                     <p className="text-sage-800 italic mb-4">
-                      "Starting therapy takes courage, and I'm here to meet you with compassion, curiosity, and respect. Let's take the next step together—to explore your true self, clarify where you want to be, and discover how to get there."
+                      &ldquo;Starting therapy takes courage, and I&rsquo;m here to meet you with compassion, curiosity, and respect. Let&rsquo;s take the next step together—to explore your true self, clarify where you want to be, and discover how to get there.&rdquo;
                     </p>
                     <p className="text-sage-700 font-medium">— Denise Potter, LMSW</p>
                   </div>
@@ -263,21 +256,14 @@ export default function AboutPage() {
                 className="w-full lg:w-1/3 relative"
               >
                 <div className="relative w-full aspect-square overflow-hidden rounded-lg shadow-lg">
-                  <img
-                    src="/images/geoff-headshot.png"
+                  <Image
+                    src="/images/geoff-headshot.jpg"
                     alt="Geoffery Stevens, LMSW"
-                    className="w-full h-full"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
                     style={{
-                      display: 'block',
-                      position: 'relative',
-                      zIndex: 1,
                       objectFit: 'cover',
-                      objectPosition: 'center 30%',
-                      width: '100%',
-                      height: '100%'
-                    }}
-                    onError={(e) => {
-                      console.error('Image failed to load');
+                      objectPosition: 'center 30%'
                     }}
                   />
                   

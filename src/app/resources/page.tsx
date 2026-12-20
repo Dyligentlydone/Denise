@@ -171,8 +171,8 @@ export default function ResourcesPage() {
             Need More Personalized Support?
           </h2>
           <p className="text-lg text-sage-700 max-w-3xl mx-auto mb-8">
-            While these resources can be helpful, they're not a substitute for professional help. 
-            If you're struggling, consider reaching out to a licensed therapist.
+            While these resources can be helpful, they&rsquo;re not a substitute for professional help. 
+            If you&rsquo;re struggling, consider reaching out to a licensed therapist.
           </p>
           <Link
             href="/contact"
