@@ -269,9 +269,6 @@ export default function ContactPage() {
                       <div className="ml-4">
                         <h4 className="text-base font-semibold text-gray-900">Phone</h4>
                         <p className="mt-1 text-gray-700">(616) 951-1852</p>
-                        <p className="text-sm text-gray-600 mt-1">
-                          Available Mon-Fri, 9am-5pm
-                        </p>
                       </div>
                     </div>
                     
