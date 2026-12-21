@@ -363,7 +363,38 @@ export default function AboutPage() {
                 ))}
               </div>
             </motion.div>
-            
+
+            {/* Contact Info */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="bg-white p-6 rounded-lg border-l-4 border-sage-500 mt-8"
+            >
+              <h3 className="text-xl font-semibold text-sage-800 mb-4">Contact Geoff Directly</h3>
+              <div className="space-y-3">
+                <div className="flex items-center">
+                  <span className="text-sage-600 mr-3">Email:</span>
+                  <a
+                    href="mailto:geofferystevens@gmail.com"
+                    className="text-sage-700 hover:text-sage-900 transition-colors"
+                  >
+                    geofferystevens@gmail.com
+                  </a>
+                </div>
+                <div className="flex items-center">
+                  <span className="text-sage-600 mr-3">Phone:</span>
+                  <a
+                    href="tel:2699292333"
+                    className="text-sage-700 hover:text-sage-900 transition-colors"
+                  >
+                    (269) 929-2333
+                  </a>
+                </div>
+              </div>
+            </motion.div>
+
             <div className="mt-12 text-center">
               <a 
                 href="https://denise-potter.clientsecure.me/"
