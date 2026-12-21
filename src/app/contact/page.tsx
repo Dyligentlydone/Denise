@@ -299,18 +299,18 @@ export default function ContactPage() {
                       </div>
                       <div className="ml-4">
                         <h4 className="text-base font-semibold text-gray-900">Office Hours</h4>
-                        <ul className="mt-1 space-y-1 text-gray-700">
-                          <li className="flex justify-between">
-                            <span>Monday - Friday</span>
-                            <span>9:00AM - 7:00PM</span>
+                        <ul className="mt-2 text-gray-700 divide-y divide-sage-100">
+                          <li className="flex justify-between items-baseline gap-3 py-1.5">
+                            <span className="whitespace-nowrap">Monday – Friday</span>
+                            <span className="whitespace-nowrap text-gray-600">9:00 AM – 7:00 PM</span>
                           </li>
-                          <li className="flex justify-between">
-                            <span>Saturday</span>
-                            <span>10:00 AM - 2:00 PM</span>
+                          <li className="flex justify-between items-baseline gap-3 py-1.5">
+                            <span className="whitespace-nowrap">Saturday</span>
+                            <span className="whitespace-nowrap text-gray-600">10:00 AM – 2:00 PM</span>
                           </li>
-                          <li className="flex justify-between">
-                            <span>Sunday</span>
-                            <span>Closed</span>
+                          <li className="flex justify-between items-baseline gap-3 py-1.5">
+                            <span className="whitespace-nowrap">Sunday</span>
+                            <span className="whitespace-nowrap text-gray-600">Closed</span>
                           </li>
                         </ul>
                       </div>
