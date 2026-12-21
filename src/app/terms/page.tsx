@@ -24,8 +24,8 @@ export default function Terms() {
               <p>Phone: <a href="tel:616-951-1852" className="text-sage-600 hover:underline">616-951-1852</a></p>
               <p>Email: <a href="mailto:therapy@denisepotter.com" className="text-sage-600 hover:underline">therapy@denisepotter.com</a></p>
               <p className="mt-2">Office Address:</p>
-              <p>4829 E. Beltline Ave NE, Suite 303</p>
-              <p>Grand Rapids, MI 49525</p>
+              <p>6011 W River Dr NE, Suite A</p>
+              <p>Belmont, MI 49306</p>
             </div>
           </section>
 

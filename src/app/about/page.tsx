@@ -41,7 +41,7 @@ export default function AboutPage() {
                 <div className="relative w-full aspect-square overflow-hidden rounded-lg shadow-lg">
                   <Image
                     src="/images/headshot.jpg"
-                    alt="Denise Potter, LMSW"
+                    alt="Denise Potter, LMSW, AcHT, Coach"
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 33vw"
@@ -71,12 +71,12 @@ export default function AboutPage() {
                         fontWeight: 'bold',
                         color: 'white',
                         margin: 0
-                      }}>Denise Potter, LMSW</h3>
+                      }}>Denise Potter, LMSW, AcHT, Coach</h3>
                       <p style={{
                         color: '#e6fffa',
                         margin: '0.25rem 0 0 0',
                         fontSize: '0.875rem'
-                      }}>Licensed Master Social Worker</p>
+                      }}>Licensed Master Social Worker • Advanced Certified Hypnotherapist • Coach</p>
                     </div>
                   </div>
                 </div>
@@ -111,7 +111,7 @@ export default function AboutPage() {
                     <p className="text-sage-800 italic mb-4">
                       &ldquo;Starting therapy takes courage, and I&rsquo;m here to meet you with compassion, curiosity, and respect. Let&rsquo;s take the next step together—to explore your true self, clarify where you want to be, and discover how to get there.&rdquo;
                     </p>
-                    <p className="text-sage-700 font-medium">— Denise Potter, LMSW</p>
+                    <p className="text-sage-700 font-medium">— Denise Potter, LMSW, AcHT, Coach</p>
                   </div>
                 </div>
               </motion.div>
@@ -209,6 +209,14 @@ export default function AboutPage() {
                   <li className="flex items-start">
                     <span className="text-sage-600 mr-2">•</span>
                     <span>Licensed Master Social Worker (LMSW) — State of Michigan</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-sage-600 mr-2">•</span>
+                    <span>Advanced Certified Hypnotherapist (AcHT)</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-sage-600 mr-2">•</span>
+                    <span>Certified Coach</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-sage-600 mr-2">•</span>

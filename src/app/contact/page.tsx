@@ -248,11 +248,11 @@ export default function ContactPage() {
                       <div className="ml-4">
                         <h4 className="text-base font-semibold text-gray-900">Office Location</h4>
                         <p className="mt-1 text-gray-700">
-                          4829 E. Beltline Ave NE STE 303<br />
-                          Grand Rapids, MI 49525
+                          6011 W River Dr NE, Suite A<br />
+                          Belmont, MI 49306
                         </p>
                         <a 
-                          href="https://maps.google.com" 
+                          href="https://www.google.com/maps/search/?api=1&query=6011+W+River+Dr+NE+Suite+A+Belmont+MI+49306" 
                           target="_blank" 
                           rel="noopener noreferrer"
                           className="inline-block mt-2 text-sage-600 hover:text-sage-800 text-sm font-medium transition-colors"
